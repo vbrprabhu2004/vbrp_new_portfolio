@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import vbrp from "../assets/vbrp 6.png";
+import vbrp from "../assets/vbrp.jpg";
 
 function Hero() {
   return (
@@ -46,7 +46,7 @@ function Hero() {
             </a>
 
             <a
-              href="/VBRP Resume 6.0 1.pdf"
+              href="/VBRP New Resume (Without Photo).pdf"
               download
               className="px-6 py-3 border border-gray-500 rounded-lg hover:border-orange-400 transition"
             >
