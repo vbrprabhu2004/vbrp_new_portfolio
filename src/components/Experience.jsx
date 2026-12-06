@@ -12,12 +12,12 @@ const experiences = [
     duration: "Nov 2026 – Present",
     location: "Hyderabad, Telangana, India",
     description:
-      "",
+      "Currently working as an Analyst at Deloitte USI within the Human Capital business area, aligned with HR Strategy & Technology and the Workday talent subgroup. Leveraging tools and technologies such as Workday, XML, and Excel in the HR technology space to support technology-driven HR solutions.",
     logo: deloitteLogo,
     icon: <FaBriefcase size={22} />,
   },
   {
-    role: "Member Technical Intern",
+    role: "SDE Intern",
     company: "Zentropy Technologies",
     duration: "Jan 2026 – May 2026",
     location: "Chennai, Tamil Nadu, India",
@@ -32,7 +32,7 @@ const experiences = [
     duration: "Jun 2024",
     location: "Chennai, Tamil Nadu, India",
     description:
-      "Gained exposure to secure e-Governance infrastructure through the National Knowledge Network (NKN) and NIC initiatives, while developing foundational knowledge in Operating Systems, Full-Stack Development, Networking, Artificial Intelligence & Machine Learning, Computer Ethics, and Open-Source Technologies.",
+      "Completed a one-week apprenticeship program at the NIC, gaining exposure to secure e-Governance infrastructure through the National Knowledge Network (NKN) and NIC initiatives. Developed foundational knowledge in OS, Full-Stack Development, Networking, AI & ML, and Open-Source Technologies.",
     logo: nicLogo,
     icon: <FaBriefcase size={22} />,
   },
